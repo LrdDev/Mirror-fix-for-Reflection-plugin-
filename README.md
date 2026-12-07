@@ -1,5 +1,5 @@
 ### Description
-Mirror fix the cloud of [Reflection](https://github.com/JsonAsAsset/Reflection).
+Mirror fix for the cloud of [Reflection](https://github.com/JsonAsAsset/Reflection).
 <div> 
    
    [![Discord](https://img.shields.io/badge/Join%20Discord-Collector?color=black&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/gk5HFnHKs3)
