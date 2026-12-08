@@ -1,4 +1,6 @@
 ### Description
+Mirror have been updated since, this fix was just to wait to the real Mirror fix.
+You can download it [here](https://github.com/JsonAsAsset/Mirror/releases). 
 Mirror fix for the cloud of [Reflection](https://github.com/JsonAsAsset/Reflection).
 <div> 
    
